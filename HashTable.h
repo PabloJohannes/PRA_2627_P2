@@ -98,6 +98,9 @@ class HashTable: public Dict<V> {
 				for(int j=0; j<th.table[i].size(); j++){
 					TableEntry<V> entry = th.table[i].get(j);
 					out << "\n  ('"<< entry.key <<"' => "<< entry.value <<")";
+					//luego me he dado cuenta que también puedo poner:
+					//out << "\n  " << entry;
+					//pero lo dejo como está porque también me ha funcionado
 				}
 				if(th.table[i].size()!=0){
 					out << "\n";
